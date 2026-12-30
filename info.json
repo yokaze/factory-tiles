@@ -1,0 +1,13 @@
+{
+    "name": "factory-tiles",
+    "version": "0.1.0",
+    "factorio_version": "2.1",
+    "dependencies": [
+        "base >= 2.1"
+    ],
+    "title": "Factory Tiles",
+    "description": "Adds nine flooring styles to give each part of your factory a distinct look, from smelting lines to research labs.",
+    "author": "YokazeRue",
+    "contact": "https://github.com/yokaze/factory-tiles",
+    "homepage": "https://github.com/yokaze/factory-tiles"
+}

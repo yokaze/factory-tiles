@@ -1,0 +1,9 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 30. 12. 2026
+  Changes:
+    - Initial release for Factorio 2.1 with nine flooring styles, from polished concrete to Monolith.
+    - Research each floor in turn after Concrete. The final floor, Monolith, requires space science.
+    - All floors share dark titanium edging and form a vertical quay along shorelines.
+    - All nine floors have the same walking speed, vehicle friction and placement rules as refined concrete.
+    - Includes English and Japanese translations.

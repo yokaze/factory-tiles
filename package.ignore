@@ -1,0 +1,8 @@
+.DS_Store
+.gitignore
+aqua.yaml
+docs/images/floors.png
+docs/images/screenshot.png
+floor_gallery.py
+package.ignore
+Makefile
